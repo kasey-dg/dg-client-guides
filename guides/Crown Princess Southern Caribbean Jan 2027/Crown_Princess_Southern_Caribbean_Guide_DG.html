@@ -25,10 +25,11 @@ a{color:var(--teal)}
 <style>
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0e7883 0%,#2aa9a8 55%,#9ae8dd 100%);color:#fff;padding:56px 22px 110px;text-align:center}
 .hero .eyebrow{color:var(--sun);margin-bottom:14px}
-.hero h1{font-size:clamp(54px,12vw,112px);line-height:.95;color:#fff;text-shadow:0 3px 0 rgba(14,120,131,.35)}
+.hero h1{text-transform:none;font-size:clamp(36px,7.5vw,80px);line-height:1.02;max-width:900px;margin:0 auto;color:#fff;text-shadow:0 3px 0 rgba(14,120,131,.35)}
 .hero p{max-width:640px;margin:18px auto 0;font-size:17px;color:#effffb}
 .pill{display:inline-block;margin-top:22px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:9px 18px;font:600 12px Montserrat;letter-spacing:.12em;text-transform:uppercase}
-.sun{position:absolute;top:26px;right:8%;width:96px;height:96px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 18px rgba(255,237,113,.22),0 0 0 40px rgba(255,237,113,.12)}
+.sun{position:absolute;top:14px;right:4%;width:56px;height:56px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 12px rgba(255,237,113,.22),0 0 0 26px rgba(255,237,113,.12)}
+@media (max-width:700px){.sun{display:none}}
 .waves{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px}
 .brand{position:absolute;top:18px;left:22px;font:600 12px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:#fff;opacity:.92}
 </style>
@@ -36,7 +37,7 @@ a{color:var(--teal)}
   <div class="brand">Dazzling Getaways</div>
   <div class="sun" aria-hidden="true"></div>
   <div class="eyebrow">Crown Princess · Jan 17–31, 2027</div>
-  <h1 class="script">island hopping,<br>your way</h1>
+  <h1 class="script">Sue &amp; Darryl : Island Hopping, Your Way</h1>
   <p>Eight islands, fourteen nights, zero cattle-call tours. Here is how to explore each port at your own pace, with a taxi, a hungry stomach and a beach towel.</p>
   <span class="pill">Southern Caribbean Adventurer</span>
   <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 90 480 0 720 40 C960 80 1200 10 1440 45 L1440 90 L0 90Z" fill="#f7fbea"/></svg>
