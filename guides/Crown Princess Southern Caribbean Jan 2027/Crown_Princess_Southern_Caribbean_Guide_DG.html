@@ -7,14 +7,14 @@
 <meta name="claude:search" content="A colorful, mobile-friendly port-by-port travel guide for a 14-night Southern Caribbean cruise on Crown Princess, January 17 to 31, 2027. For each island it has a plan for exploring independently by taxi, restaurant picks, public beaches, taxi notes and fun island facts. Tropical teal, coral and turquoise design with illustrated island banners.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sail&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--teal:#0e7883;--turq:#9ae8dd;--coral:#ff6e67;--sun:#ffed71;--egg:#f7fbea;--ink:#12353a;--mut:#4f6f73;--card:#ffffff;--line:rgba(14,120,131,.16)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--egg);color:var(--ink);font:400 16px/1.6 Montserrat,system-ui,sans-serif}
 h1,h2,h3{margin:0}
-.script{font-family:Sail,cursive;text-transform:lowercase;font-weight:400}
+.script{font-family:Fraunces,Georgia,serif;text-transform:capitalize;font-weight:500;letter-spacing:-.01em}
 .eyebrow{font:600 12px/1 Montserrat;letter-spacing:.16em;text-transform:uppercase}
 a{color:var(--teal)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -25,7 +25,7 @@ a{color:var(--teal)}
 <style>
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0e7883 0%,#2aa9a8 55%,#9ae8dd 100%);color:#fff;padding:56px 22px 110px;text-align:center}
 .hero .eyebrow{color:var(--sun);margin-bottom:14px}
-.hero h1{text-transform:none;font-size:clamp(36px,7.5vw,80px);line-height:1.02;max-width:900px;margin:0 auto;color:#fff;text-shadow:0 3px 0 rgba(14,120,131,.35)}
+.hero h1{text-transform:none;font-weight:600;font-size:clamp(36px,7.5vw,80px);line-height:1.02;max-width:900px;margin:0 auto;color:#fff;text-shadow:0 3px 0 rgba(14,120,131,.35)}
 .hero p{max-width:640px;margin:18px auto 0;font-size:17px;color:#effffb}
 .pill{display:inline-block;margin-top:22px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:9px 18px;font:600 12px Montserrat;letter-spacing:.12em;text-transform:uppercase}
 .sun{position:absolute;top:14px;right:4%;width:56px;height:56px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 12px rgba(255,237,113,.22),0 0 0 26px rgba(255,237,113,.12)}
@@ -278,8 +278,8 @@ const PORTS=[
  tag:`Long days, late departure, flying fish and a Friday night fish fry that's worth the hype.`,
  facts:[["National dish","Flying fish with cou-cou (cornmeal and okra) is the national dish."],["UNESCO downtown","Historic Bridgetown and its Garrison are a UNESCO World Heritage site."],["Rum roots","Mount Gay traces its rum-making back to 1703, and Barbados is often called the birthplace of rum."]],
  visits:[
- {t:"Beach day &amp; Friday fish fry",d:"Fri, Jan 22",h:"7:00 AM – 9:00 PM",back:"Be back at the pier by about 7:45 PM",
-  steps:[["Morning · Carlisle Bay","Taxi (about 5 minutes) to <b>Carlisle Bay</b>: calm, clear water, lifeguarded sections and sea turtles that cruise right by."],["Lunch","A short hop to Pebbles Beach for a <b>Cuz's Fish Shack</b> fish cutter. Expect a line: it's the island's most famous fish sandwich."],["Late afternoon","Taxi to <b>Oistins</b>, about 20 minutes away, for an early dinner at the weekly Friday-night fish fry. Vendors fire up from around 6 PM, so arrive early to snag a table."],["Head back by 7:00","Leave Oistins around 7 PM so you're aboard comfortably before sailing. Ask your driver to wait or pre-book the return."]],
+ {t:"Submarine morning, then beach &amp; fish fry",d:"Fri, Jan 22",h:"7:00 AM – 9:00 PM",back:"Be back at the pier by about 7:45 PM",
+  steps:[["Morning · your booked tour","You're all set for the <b>Atlantis Submarine Scenic Adventure</b> (8:45–11:15 AM), so there's nothing to plan before lunch. Check the meeting time and spot in your Princess app or on the tour ticket."],["Lunch","Once you're back, taxi to Pebbles Beach for a <b>Cuz's Fish Shack</b> fish cutter. Expect a line: it's the island's most famous fish sandwich."],["Afternoon · Carlisle Bay","Settle in at <b>Carlisle Bay</b> (about 5 minutes by taxi from the port): calm, clear water, lifeguarded sections and sea turtles that cruise right by."],["Early evening · Oistins","If you still have energy, taxi to <b>Oistins</b> (about 20 minutes) for the weekly Friday-night fish fry. Vendors fire up from around 6 PM. Leave by about 7 PM so you're aboard comfortably before sailing, and ask your driver to wait or pre-book the return."]],
   taxi:`<b>Taxi note:</b> Taxi fares are set by the Transport Authority and printed on rate cards. Budget about US$20 each way to Oistins. Drivers also take US dollars (BBD $2 = USD $1).`},
  {t:"Caves, rum &amp; island drive",d:"Fri, Jan 29",h:"7:00 AM – 9:00 PM",back:"Be back at the pier by about 7:45 PM",
   steps:[["Morning · Harrison's Cave","Head inland to <b>Harrison's Cave</b> (about 30 minutes) for the tram ride through glittering crystal caverns. Book a timed slot online."],["Midday · pick one","<b>St. Nicholas Abbey</b> for a 17th-century plantation house, rum tasting and a 1914 steam train, or a tasting at <b>Foursquare Rum Distillery</b>."],["Afternoon · Atlantic side","Drive the wild east coast toward Bathsheba for ocean views and rock formations, then loop back to the beach at Carlisle Bay."],["Sunset sail-away","With a 9 PM departure, you can enjoy a long, unhurried day. Stay on the Barbados side of the island for a calm return."]],
@@ -315,7 +315,7 @@ const PORTS=[
 ];
 
 /* ---------- build page ---------- */
-const DAYS=[["Sun · Jan 17","San Juan","Board · sail 7:00 PM","sanjuan","sj"],["Mon · Jan 18","St. Maarten","7:00 AM – 4:00 PM","stmaarten",""],["Tue · Jan 19","Martinique","8:00 AM – 6:00 PM","martinique",""],["Wed · Jan 20","Grenada","8:00 AM – 6:00 PM","grenada",""],["Thu · Jan 21","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 22","Barbados","7:00 AM – 9:00 PM","barbados",""],["Sat · Jan 23","At sea","Sea day","seadays","sea"],["Sun · Jan 24","San Juan","6:00 AM – 7:00 PM","sanjuan","sj"],["Mon · Jan 25","St. Thomas","8:00 AM – 6:00 PM","stthomas",""],["Tue · Jan 26","St. Maarten","8:00 AM – 6:00 PM","stmaarten",""],["Wed · Jan 27","Antigua","7:00 AM – 5:00 PM","antigua",""],["Thu · Jan 28","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 29","Barbados","7:00 AM – 9:00 PM","barbados",""],["Sat · Jan 30","At sea","Sea day","seadays","sea"],["Sun · Jan 31","San Juan","Arrive 6:00 AM","sanjuan","sj"]];
+const DAYS=[["Sun · Jan 17","San Juan","Board · sail 7:00 PM","sanjuan","sj"],["Mon · Jan 18","St. Maarten","7:00 AM – 4:00 PM","stmaarten",""],["Tue · Jan 19","Martinique","8:00 AM – 6:00 PM","martinique",""],["Wed · Jan 20","Grenada","8:00 AM – 6:00 PM","grenada",""],["Thu · Jan 21","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 22","Barbados","Submarine tour booked","barbados",""],["Sat · Jan 23","At sea","Sea day","seadays","sea"],["Sun · Jan 24","San Juan","6:00 AM – 7:00 PM","sanjuan","sj"],["Mon · Jan 25","St. Thomas","8:00 AM – 6:00 PM","stthomas",""],["Tue · Jan 26","St. Maarten","8:00 AM – 6:00 PM","stmaarten",""],["Wed · Jan 27","Antigua","7:00 AM – 5:00 PM","antigua",""],["Thu · Jan 28","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 29","Barbados","7:00 AM – 9:00 PM","barbados",""],["Sat · Jan 30","At sea","Sea day","seadays","sea"],["Sun · Jan 31","San Juan","Arrive 6:00 AM","sanjuan","sj"]];
 
 document.getElementById("days").innerHTML=DAYS.map(d=>`<a class="day ${d[4]}" href="#${d[3]}"><b>${d[0]}</b><span>${d[1]}</span><i>${d[2]}</i></a>`).join("");
 document.getElementById("navlist").innerHTML=[["overview","Overview"]].concat(PORTS.map(p=>[p.id,p.name]),[["seadays","Sea days"]]).map(a=>`<li><a href="#${a[0]}">${a[1]}</a></li>`).join("");
