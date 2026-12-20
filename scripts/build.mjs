@@ -169,6 +169,18 @@ const guides = [
     ],
   },
   {
+    // One-time client guide. Group is intentionally not in the home-page order list, so it is unlisted (direct link only).
+    source: "guides/Crown Princess Southern Caribbean Jan 2027",
+    path: "crown-princess-southern-caribbean-jan-2027",
+    group: "Unlisted",
+    pages: [
+      {
+        file: "Crown_Princess_Southern_Caribbean_Guide_DG.html",
+        title: "Crown Princess Southern Caribbean Port Guide (Jan 2027)",
+      },
+    ],
+  },
+  {
     source: "dowdy-travel",
     path: "dowdy-travel",
     group: "Partner Guides",
