@@ -72,7 +72,7 @@ section{scroll-margin-top:64px}
 </style>
 <main>
 <section class="glance wrap" id="overview">
-  <h2 class="script">your 15 days at a glance</h2>
+  <h2 class="script">Your cruise at a glance</h2>
   <p class="sub">Tap any day to jump to the plan. Times are local, from your booking itinerary.</p>
   <div class="days" id="days"></div>
   <div class="tips">
@@ -203,7 +203,7 @@ function scene(k){
 
 /* ---------- content ---------- */
 const PORTS=[
-{id:"sanjuan",name:"San Juan",sub:"Puerto Rico · Jan 17, 24 &amp; 31",
+{id:"sanjuan",name:"San Juan",sub:"Puerto Rico · Jan 17 &amp; 24",
  tag:`Old-world forts, piña coladas and a beach city right next door.`,
  facts:[["Old &amp; blue","Old San Juan was settled in 1521. Those blue-gray cobblestones are said to have arrived as ballast in Spanish ships."],["Cocktail drama","The piña colada became Puerto Rico's official drink in 1978, and two places claim they invented it. Barrachina says 1963."],["UNESCO stars","El Morro and San Cristóbal, the two big forts, are part of a UNESCO World Heritage site."]],
  visits:[
@@ -212,9 +212,7 @@ const PORTS=[
   taxi:`<b>Taxi note:</b> Rides between the airport, hotels and the cruise piers use fixed, posted zone rates. Look for the rate card in the cab.`},
  {t:"Turnaround day",d:"Sun, Jan 24",h:"6:00 AM – 7:00 PM",back:"Be back at the pier by about 5:45 PM",
   steps:[["Morning · beach first","Taxi to <b>Balneario El Escambrón</b>, the public beach tucked between Old San Juan and Condado. Calm, reef-sheltered water, lifeguards and restrooms."],["Midday · forts","Taxi back to Old San Juan. One $10 ticket covers <b>El Morro and San Cristóbal</b> for 24 hours, and the grassy lawn out front is a kite-flying hot spot. The forts are open daily, usually 9 AM to 5 PM."],["Lunch","<b>El Jibarito</b> on Calle Sol is the local-comfort-food move. Save room for flan."],["Slow afternoon","Wander Calle Fortaleza and Calle San Francisco, pop into the cathedral, and then amble back toward the pier along Paseo de la Princesa."]],
-  taxi:`<b>Taxi note:</b> Fixed zone fares cover the piers, Old San Juan, Condado and Isla Verde. Elsewhere the meter runs. Ask the driver which applies before you go.`},
- {t:"Last morning",d:"Sun, Jan 31",h:"Arrive 6:00 AM",back:"Your flight time decides how much you can squeeze in",
-  steps:[["Heading home?","If your flight is later in the day, Old San Juan is an easy morning stroll from the pier. Otherwise take it easy, have a leisurely airport breakfast and keep your passports handy."]],taxi:`<b>Taxi note:</b> Airport rides from the piers are posted fixed fares. Ask for the rate card.`}
+  taxi:`<b>Taxi note:</b> Fixed zone fares cover the piers, Old San Juan, Condado and Isla Verde. Elsewhere the meter runs. Ask the driver which applies before you go.`}
  ],
  eats:[["Barrachina","104 Calle Fortaleza. Courtyard dining in a two-century-old colonial building, and the home of the 1963 piña colada claim. Open Sundays."],["El Jibarito","280 Calle Sol. Family-run, no-frills Puerto Rican food that's been around since 1994. Open daily."]],
  beaches:[["Balneario El Escambrón","Public beach with lifeguards, restrooms and calm water. A snorkel favorite, with a marine park just offshore."],["Ocean Park","Where locals go: a long, golden stretch, breezy and good for walks. Fewer amenities."],["Playita del Condado","Condado's small public beach by the Dos Hermanos bridge. Easy to pair with a stroll."]],
@@ -315,7 +313,7 @@ const PORTS=[
 ];
 
 /* ---------- build page ---------- */
-const DAYS=[["Sun · Jan 17","San Juan","Board · sail 7:00 PM","sanjuan","sj"],["Mon · Jan 18","St. Maarten","7:00 AM – 4:00 PM","stmaarten",""],["Tue · Jan 19","Martinique","8:00 AM – 6:00 PM","martinique",""],["Wed · Jan 20","Grenada","8:00 AM – 6:00 PM","grenada",""],["Thu · Jan 21","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 22","Barbados","Submarine tour booked","barbados",""],["Sat · Jan 23","At sea","Sea day","seadays","sea"],["Sun · Jan 24","San Juan","6:00 AM – 7:00 PM","sanjuan","sj"],["Mon · Jan 25","St. Thomas","8:00 AM – 6:00 PM","stthomas",""],["Tue · Jan 26","St. Maarten","8:00 AM – 6:00 PM","stmaarten",""],["Wed · Jan 27","Antigua","7:00 AM – 5:00 PM","antigua",""],["Thu · Jan 28","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 29","Barbados","7:00 AM – 9:00 PM","barbados",""],["Sat · Jan 30","At sea","Sea day","seadays","sea"],["Sun · Jan 31","San Juan","Arrive 6:00 AM","sanjuan","sj"]];
+const DAYS=[["Sun · Jan 17","San Juan","Board · sail 7:00 PM","sanjuan","sj"],["Mon · Jan 18","St. Maarten","7:00 AM – 4:00 PM","stmaarten",""],["Tue · Jan 19","Martinique","8:00 AM – 6:00 PM","martinique",""],["Wed · Jan 20","Grenada","8:00 AM – 6:00 PM","grenada",""],["Thu · Jan 21","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 22","Barbados","Submarine tour booked","barbados",""],["Sat · Jan 23","At sea","Sea day","seadays","sea"],["Sun · Jan 24","San Juan","6:00 AM – 7:00 PM","sanjuan","sj"],["Mon · Jan 25","St. Thomas","8:00 AM – 6:00 PM","stthomas",""],["Tue · Jan 26","St. Maarten","8:00 AM – 6:00 PM","stmaarten",""],["Wed · Jan 27","Antigua","7:00 AM – 5:00 PM","antigua",""],["Thu · Jan 28","St. Lucia","8:00 AM – 6:00 PM","stlucia",""],["Fri · Jan 29","Barbados","7:00 AM – 9:00 PM","barbados",""],["Sat · Jan 30","At sea","Sea day","seadays","sea"]];
 
 document.getElementById("days").innerHTML=DAYS.map(d=>`<a class="day ${d[4]}" href="#${d[3]}"><b>${d[0]}</b><span>${d[1]}</span><i>${d[2]}</i></a>`).join("");
 document.getElementById("navlist").innerHTML=[["overview","Overview"]].concat(PORTS.map(p=>[p.id,p.name]),[["seadays","Sea days"]]).map(a=>`<li><a href="#${a[0]}">${a[1]}</a></li>`).join("");
